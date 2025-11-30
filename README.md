@@ -114,4 +114,3 @@ curl -X POST http://localhost:8080/api/students \
 
 ## 🏷️ License
 This project is open-source and available under the MIT License.
-
